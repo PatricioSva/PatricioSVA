@@ -1,17 +1,18 @@
-
 <div align="center">
 
-# Alysson Henrique Patrício da Silva
+<a href="https://patriciosva.github.io/">
+  <img src="./assets/portfolio-header.svg" alt="Alysson Patrício — Curiosity, made computable. Computer Science, Machine Learning and Mathematics." width="100%" />
+</a>
 
-**Computer Science Student | Machine Learning & AI**
+### Alysson Henrique Patrício da Silva
+
+**Computer Science Student · Machine Learning & AI · Academic Teaching Assistant**
+
+<a href="https://patriciosva.github.io/"><img src="https://img.shields.io/badge/EXPLORE-PORTFOLIO-c5f175?style=for-the-badge&amp;labelColor=172721" alt="Explore my portfolio" /></a>
+<a href="https://github.com/PatricioSva?tab=repositories"><img src="https://img.shields.io/badge/VIEW-PROJECTS-c5f175?style=for-the-badge&amp;labelColor=172721" alt="View my projects" /></a>
+<a href="https://br.linkedin.com/in/alysson-henrique-patr%C3%ADcio-da-silva-596657449"><img src="https://img.shields.io/badge/CONNECT-LINKEDIN-c5f175?style=for-the-badge&amp;labelColor=172721" alt="Connect on LinkedIn" /></a>
 
 `Python` · `Mathematics` · `Machine Learning` · `Data Science`
-
-<img src="./gradiente-animado.gif" width="900" alt="Gradient descent animation illustrating parameter optimization and loss reduction." />
-
-Understanding the mathematics behind intelligent systems.
-
-[LinkedIn](https://br.linkedin.com/in/alysson-henrique-patr%C3%ADcio-da-silva-596657449) · [Repositories](https://github.com/PatricioSva?tab=repositories)
 
 </div>
 
@@ -86,6 +87,15 @@ continuous integration with GitHub Actions.
 [View Repository](https://github.com/PatricioSva/customer-intelligence-ml-lab)
 
 
+### Brain MRI Neural Lab
+
+An educational PyTorch project exploring classification of brain MRI slices
+into three tumor categories, with a Streamlit interface and patient-separated splits.
+
+Educational research only: not clinically validated and not a diagnostic tool.
+
+[View Repository](https://github.com/PatricioSva/brain-mri-neural-lab)
+
 ### Linear Regression from Scratch
 
 Implementation of linear regression in Python,
@@ -153,6 +163,8 @@ architecture and primary development.
   Cisco Networking Academy.
 
 ## 06 · Current Focus
+
+<img src="./gradiente-animado.gif" width="900" alt="Gradient descent animation illustrating parameter optimization and loss reduction." />
 
 - Implementing machine learning algorithms from scratch.
 - Strengthening mathematical foundations.
