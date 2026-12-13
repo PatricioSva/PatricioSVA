@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://patriciosva.github.io/">
-  <img src="./assets/portfolio-header.svg" alt="Alysson Patrício — Curiosity, made computable. Computer Science, Machine Learning and Mathematics." width="100%" />
+  <img src="./assets/banner-aprendizado.gif" alt="Animated illustration of a regression line adjusting toward synthetic data. Alysson Patrício — Curiosity, made computable." width="100%" />
 </a>
 
 ### Alysson Henrique Patrício da Silva
@@ -34,6 +34,16 @@ and model evaluation.
 
 My long-term goal is to build an international career
 in Machine Learning.
+
+<details>
+<summary><strong>Explore the mathematics behind the banner</strong></summary>
+
+The moving line illustrates a parameter being adjusted to fit synthetic observations.
+The vertical segments show the residuals between the points and the line.
+It is a visual illustration, not a recorded training run.
+
+Try adjusting a model yourself in the [interactive regression lab](https://patriciosva.github.io/#lab).
+</details>
 
 ## 02 · Technical Skills
 
